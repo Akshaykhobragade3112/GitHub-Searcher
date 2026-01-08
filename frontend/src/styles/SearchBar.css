@@ -1,0 +1,45 @@
+a.search-bar {
+  display: flex;
+  gap: 10px;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.search-bar input,
+.search-bar select {
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* ---------- DESKTOP ---------- */
+.search-bar input {
+  width: 260px;
+}
+
+.search-bar select {
+  width: 160px;
+}
+
+/* ---------- MOBILE (ROW, RESPONSIVE) ---------- */
+@media (max-width: 768px) {
+  .search-bar {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .search-bar input {
+    flex: 1;          /* takes remaining space */
+    width: auto;
+    font-size: 14px;
+  }
+
+  .search-bar select {
+    width: 120px;     /* fixed, touch friendly */
+    font-size: 14px;
+  }
+}
